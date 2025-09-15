@@ -1,0 +1,52 @@
+h1{
+    color:rgb(36, 187, 187);
+}
+
+P{
+    color:rgb(1, 19, 19);
+    text-align:right
+    padding: 25px;
+}
+
+#header-2 {
+    color:aquamarine;
+    text-decoration: underline;
+}
+
+.p-css {
+    color: green;
+    font-size: 20px;
+}
+
+* {
+    background-colour: rgb(168, 35, 117);
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 30px;
+    font-weight: lighter;
+    text-align: left;
+    text-transform: lowercase;
+    letter-spacing: 5px;
+    line-height: 1.5px;
+}
+
+.box-model{
+    width:600px;
+    height: 500px;
+    background-color: rgb(17, 34, 33);
+    padding: 20px
+    border: 3px solid black;
+}
+
+.box{
+    width: 400px;
+    height: 300px;
+    background-color: lightcoral;
+    margin: 20px auto;
+    border: 3px solid black;
+}
+
+.box p{
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
